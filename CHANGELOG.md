@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.6a2](https://github.com/TigreGotico/baresipy/tree/1.2.6a2) (2026-11-29)
+
+[Full Changelog](https://github.com/TigreGotico/baresipy/compare/1.2.6a1...1.2.6a2)
+
+**Merged pull requests:**
+
+- docs: add docs/index.md [\#80](https://github.com/TigreGotico/baresipy/pull/80) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [1.2.6a1](https://github.com/TigreGotico/baresipy/tree/1.2.6a1) (2026-09-17)
 
 [Full Changelog](https://github.com/TigreGotico/baresipy/compare/1.2.5a1...1.2.6a1)
